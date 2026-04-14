@@ -1,0 +1,11 @@
+{
+  "name": "dlp-extension",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "terser src/content.js --compress --mangle --output content.js"
+  },
+  "devDependencies": {
+    "terser": "^5.39.0"
+  }
+}
